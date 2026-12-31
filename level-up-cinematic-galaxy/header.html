@@ -1,0 +1,28 @@
+{{#loggedin}}
+<div id="links" class="site-brand">
+    <a class="brand-mark" href="#" onclick="loadHome();return false;" aria-label="LEVEL UP home">
+        <img src="./images/logo.svg" alt="videogamestore logo">
+        <span>LEVEL<span class="brand-accent">UP</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+        <a href="#" onclick="loadHome();return false;">Home</a>
+        <a href="#" onclick="editProfile();return false;">Profile</a>
+        <a href="#" onclick="showCart();return false;">Cart</a>
+    </nav>
+</div>
+<div class="header-actions">
+    <span class="welcome-user">WELCOME, <strong>{{username}}</strong></span>
+    <a class="logout-link" href="#" onclick="userService.logout();return false;">LOG OUT</a>
+    <div class="cart" onclick="showCart()" aria-label="Open cart"><i class="fa-solid fa-cart-shopping"></i><div id="cart-items">0</div></div>
+</div>
+{{/loggedin}}
+{{#loggedout}}
+<div id="links" class="site-brand">
+    <a class="brand-mark" href="#" onclick="loadHome();return false;" aria-label="LEVEL UP home">
+        <img src="./images/logo.svg" alt="videogamestore logo">
+        <span>LEVEL<span class="brand-accent">UP</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="#" onclick="loadHome();return false;">Home</a></nav>
+</div>
+<div class="header-actions"><a class="login-link" href="#" onclick="showLoginForm();return false;">SIGN IN</a></div>
+{{/loggedout}}

@@ -1,0 +1,50 @@
+<section class="galaxy-hero">
+    <div class="hero-orbit hero-orbit-one"></div>
+    <div class="hero-orbit hero-orbit-two"></div>
+    <div class="hero-side-label">ENTER THE NEXT DIMENSION</div>
+    <div class="hero-content">
+        <div class="hero-eyebrow"><span></span> YOUR NEXT ADVENTURE STARTS HERE <span></span></div>
+        <h1>LEVEL <span>UP</span></h1>
+        <div class="hero-rule"><i></i></div>
+        <p class="hero-tagline">PLAY BEYOND LIMITS</p>
+        <p class="hero-description">Discover your next obsession. Explore unforgettable worlds, legendary adventures, and games worth getting lost in.</p>
+        <a class="hero-cta" href="#storefront">EXPLORE THE COLLECTION <i class="fa-solid fa-arrow-down"></i></a>
+    </div>
+    <div class="hero-bottom-note"><span class="hero-dot"></span> THE UNIVERSE OF GAMING AWAITS</div>
+    <div class="hero-scroll-cue"><span></span> SCROLL TO EXPLORE</div>
+</section>
+
+<section id="storefront" class="storefront-section">
+    <div class="storefront-heading">
+        <div class="section-kicker">FIND YOUR NEXT WORLD</div>
+        <h2>Explore the collection</h2>
+        <p>Choose your genre. Find your game. Begin your next adventure.</p>
+    </div>
+    <div class="filter-box galaxy-panel">
+        <div class="filter-heading"><span class="filter-icon"><i class="fa-solid fa-sliders"></i></span><div><div class="section-kicker">REFINE YOUR SEARCH</div><h3>Game filters</h3></div></div>
+        <div class="form-floating mb-3">
+            <select name="" id="category-select" class="form-select" onchange="setCategory(this)">
+                <option value="0">Show All</option>
+            </select>
+            <label for="category-select">Category</label>
+        </div>
+        <div class="price-filter">
+            <label for="min-price" class="form-label">Minimum Price <span class="price-value">$<span id="min-price-display">0</span></span></label>
+            <input type="range" class="form-range" id="min-price" min="0" max="200" value="0" onchange="setMinPrice(this)">
+        </div>
+        <div class="price-filter">
+            <label for="max-price" class="form-label">Maximum Price <span class="price-value">$<span id="max-price-display">200</span></span></label>
+            <input type="range" class="form-range" id="max-price" min="0" max="200" value="200" onchange="setMaxPrice(this)">
+        </div>
+        <div class="form-floating mb-3">
+            <select name="" id="subcategory-select" class="form-select" onchange="setSubcategory(this)">
+                <option value="">Show All</option>
+                <option>Action</option><option>Adventure</option><option>RPG</option>
+                <option>Sports</option><option>Racing</option><option>Shooter</option>
+                <option>Fighting</option><option>Strategy</option><option>Simulation</option><option>Puzzle</option>
+            </select>
+            <label for="subcategory-select">Genre</label>
+        </div>
+    </div>
+    <div id="content" class="content product-grid"></div>
+</section>

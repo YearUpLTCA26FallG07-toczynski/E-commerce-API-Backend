@@ -1,0 +1,11 @@
+LEVEL UP — cinematic galaxy update
+
+1. Back up your current frontend files.
+2. Replace your current index.html with this package's index.html.
+3. Replace home.html and header.html with the versions in this package.
+4. Copy css/galaxy-theme.css into your existing frontend/css/ folder.
+5. Keep your existing css/main.css, Bootstrap, JavaScript, images, and service files.
+6. The updated index.html loads css/galaxy-theme.css AFTER css/main.css so the new theme overrides older styling.
+7. Hard refresh the page with Ctrl+F5.
+
+The CSS galaxy is built from animated gradients and star layers, so it does not require an extra background image.
