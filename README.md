@@ -16,17 +16,6 @@ The project features a custom-designed, futuristic galaxy-inspired interface wit
 - Add games to your shopping cart.
 - Manage and clear your cart.
 
-### 👤 User Accounts
-- User registration and login.
-- Secure account authentication.
-- View and update profile information.
-- Different authorization levels for users and administrators.
-
-### ⚙️ Administration
-- Manage product categories.
-- Create, update, and delete categories.
-- Restrict administrative operations to authorized administrators.
-
 ### 🌌 User Interface
 - Custom galaxy-inspired design.
 - Animated cosmic background.
@@ -43,7 +32,6 @@ The project features a custom-designed, futuristic galaxy-inspired interface wit
 | Spring Security | Authentication and authorization |
 | MySQL | Database |
 | HTML | Website structure |
-| CSS | Styling and animations |
 | JavaScript | Frontend functionality |
 | Bootstrap | Responsive design |
 | Insomnia | API testing |
